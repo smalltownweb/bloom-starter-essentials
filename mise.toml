@@ -1,0 +1,6 @@
+[tools]
+node = "22.22.2"
+pnpm = "10.12.3"
+
+[tasks.check]
+run = "pnpm lint && pnpm test && pnpm build"
